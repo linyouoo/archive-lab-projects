@@ -1,0 +1,29 @@
+======================================================================
+Lunar Lander Agent Evaluation Report
+======================================================================
+
+Evaluation Time: 20251228_104238
+Total Tests: 100
+
+1. Landing Result Statistics:
+   Success Rate: 94.0%
+   Crash Rate: 1.0%
+   Out of Bounds: 0.0%
+
+2. Reward Statistics:
+   Average Reward: 246.29 (±75.40)
+   Reward Range: [-179.99, 313.82]
+   Median Reward: 263.90
+
+3. Efficiency Statistics:
+   Average Steps: 270.2
+   Average Fuel Consumption: 119.7
+
+4. Successful Landing Details:
+   Average Landing Error: 0.054
+   Average Landing Speed: 0.009
+   Average Fuel for Success: 121.0
+
+======================================================================
+Evaluation Complete
+======================================================================

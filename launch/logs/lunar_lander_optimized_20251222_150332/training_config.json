@@ -1,0 +1,14 @@
+{
+  "timestamp": "20251222_150332",
+  "seed": 42,
+  "use_gpu": false,
+  "use_multiprocessing": false,
+  "num_envs": 1,
+  "total_timesteps": 500000,
+  "device": "cpu",
+  "platform": "win32",
+  "is_continued_training": true,
+  "continue_from_model": "models\\lunar_lander_gpu_20251222_125756\\best_model\\best_model.zip",
+  "continue_timesteps": 10000,
+  "optimization_notes": "基于实验结果优化的版本，包含：1)稳定性改进 2)燃料效率优化 3)着陆精度提升"
+}

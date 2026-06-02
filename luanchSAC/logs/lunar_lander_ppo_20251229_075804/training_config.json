@@ -1,0 +1,15 @@
+{
+  "timestamp": "20251229_075804",
+  "seed": 42,
+  "use_gpu": false,
+  "use_multiprocessing": false,
+  "num_envs": 1,
+  "total_timesteps": 1000000,
+  "device": "cpu",
+  "platform": "win32",
+  "is_continued_training": false,
+  "continue_from_model": null,
+  "continue_timesteps": 0,
+  "optimization_notes": "使用PPO算法进行训练",
+  "algorithm": "PPO"
+}

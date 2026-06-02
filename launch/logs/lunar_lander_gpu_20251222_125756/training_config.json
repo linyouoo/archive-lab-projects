@@ -1,0 +1,10 @@
+{
+  "timestamp": "20251222_125756",
+  "seed": 42,
+  "use_gpu": false,
+  "use_multiprocessing": false,
+  "num_envs": 1,
+  "total_timesteps": 1600000,
+  "device": "cpu",
+  "platform": "win32"
+}

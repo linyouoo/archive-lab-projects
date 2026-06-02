@@ -1,0 +1,35 @@
+======================================================================
+Lunar Lander PPO Agent Evaluation Report
+======================================================================
+
+Evaluation Time: 20251229_000215
+Total Tests: 100
+Algorithm: PPO
+Training Steps: 940,000
+
+1. Landing Result Statistics:
+   Success Rate: 51.0%
+   Crash Rate: 2.0%
+   Out of Bounds: 0.0%
+
+2. Reward Statistics:
+   Average Reward: 119.36 (±105.10)
+   Reward Range: [-125.62, 283.74]
+   Median Reward: 160.66
+
+3. Efficiency Statistics:
+   Average Steps: 549.1
+   Average Fuel Consumption: 229.7
+
+4. Successful Landing Details:
+   Average Landing Error: 0.301
+   Average Landing Speed: 0.008
+   Average Fuel for Success: 175.9
+
+5. PPO-Specific Information:
+   Learning Rate: 0.000250
+   Batch Size: 256
+
+======================================================================
+Evaluation Complete
+======================================================================

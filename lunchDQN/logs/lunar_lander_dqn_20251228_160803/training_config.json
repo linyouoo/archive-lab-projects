@@ -1,0 +1,15 @@
+{
+  "timestamp": "20251228_160803",
+  "seed": 42,
+  "use_gpu": false,
+  "use_multiprocessing": false,
+  "num_envs": 1,
+  "total_timesteps": 1000000,
+  "device": "cpu",
+  "platform": "win32",
+  "is_continued_training": false,
+  "continue_from_model": null,
+  "continue_timesteps": 0,
+  "algorithm": "DQN",
+  "optimization_notes": "修复监控器文件关闭问题，使用DQN算法"
+}

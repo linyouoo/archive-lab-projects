@@ -1,0 +1,37 @@
+======================================================================
+Lunar Lander DQN Agent Evaluation Report
+======================================================================
+
+Evaluation Time: 20251228_165216
+Total Tests: 100
+Algorithm: DQN
+Exploration Rate: 0.1000
+Training Steps: 460,000
+
+1. Landing Result Statistics:
+   Success Rate: 79.0%
+   Crash Rate: 0.0%
+   Out of Bounds: 0.0%
+
+2. Reward Statistics:
+   Average Reward: 242.15 (±48.04)
+   Reward Range: [22.16, 310.89]
+   Median Reward: 250.20
+
+3. Efficiency Statistics:
+   Average Steps: 352.3
+   Average Fuel Consumption: 129.3
+
+4. Successful Landing Details:
+   Average Landing Error: 0.128
+   Average Landing Speed: 0.001
+   Average Fuel for Success: 127.7
+
+5. DQN-Specific Information:
+   Replay Buffer Size: 50,000
+   Learning Rate: 0.000250
+   Batch Size: 64
+
+======================================================================
+Evaluation Complete
+======================================================================
